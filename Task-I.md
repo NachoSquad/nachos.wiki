@@ -4,12 +4,11 @@ If the joined thread does not finish executing because it needs to wait for a ce
 Requirements
 A thread must only call KThread.join() once 
 When join() is called twice or more, it’s undefined and is not guaranteed to return
-Test Cases
-Forking Thread  ( t2 ) 
-Forking Thread ( test thread ) 
+**TEST CASES:**
+* Forking Thread  ( t2 ) 
+* Forking Thread ( test thread ) 
 
 **IMPLEMENTATION**: 
-
 ```
 //psuedocode
 
