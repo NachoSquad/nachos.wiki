@@ -25,13 +25,14 @@ sleep function:
     conditionLock acquire(); //current thread gets the lock 
 
 wake function: 
-    
+    //
     Lib.assertTrue(conditionLock isHeldByCurrentThread());
-    boolean interruptStatus = Machine.interrupt().disable(); 
-    KThread waked_thread = zzzQueue.removeFirst(); 
+    boolean interruptStatus = Machine interrupt disable; 
+    
+    KThread waked_thread = zzzQueue.removeFirst(); //sleep thread will get removed first
     waked_thread.ready(); //thread is ready to execute  
-    Machine.interrupt().restore(interruptStatus);
-    wakeAll(): //no thread gets left behind 
+    Machine interrupt().restore(interruptStatus);
+    wakeAll(): //no thread gets left behind all threads woken up
 
     Lib.assertTrue(conditionLock.isHeldByCurrentThread());
      while( ! zzzQueue.equals(null) ) { 
