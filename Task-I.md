@@ -1,9 +1,8 @@
 **EXPLANATION**: 
 The join method will force a thread to fully complete its execution. It will stop other threads from executing until the joined thread dies. Our join implementation will initialize a new thread queue for thread execution which will acquire joined thread. 
 If the joined thread does not finish executing because it needs to wait for a certain condition then we will run the next thread and wait for thread to become ready to execute. 
-Requirements
-A thread must only call KThread.join() once 
-When join() is called twice or more, it’s undefined and is not guaranteed to return
+Requirements: A thread must only call KThread.join() once. When join() is called twice or more, it’s undefined and is not guaranteed to return
+
 **TEST CASES:**
 * Forking Thread  ( t2 ) 
 * Forking Thread ( test thread ) 
