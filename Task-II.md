@@ -2,8 +2,8 @@
 This this task condition variables will be essential for thread synchronization. While waiting for a condition/occurrence, a thread can (sleep) place itself on a ThreadQueue and once the condition is satisfied the thread can be woken from the ThreadQueue. A single abstract lock keeps this system in order. A lock can be held by only one thread at a time. If a thread wants to access a certain resource it must acquire a lock first. If a thread is unable to acquire a lock it must wait until the lock becomes available ie.(is released)
 
 **TEST CASES:** 
-Test condition variables using a few threads 
-Test condition variables using many threads 
+* Test condition variables using a few threads 
+* Test condition variables using many threads 
 
 **IMPLEMENTATION:** 
 ```
