@@ -21,7 +21,7 @@ Forking Thread ( test thread )
      disable interrupts; 
 
   //initialize a queue for the joined threads to execute on if it doesn’t already exist 
-     if(joinQueue == null) {
+     if joinQueue EQUALS null  {
           joinQueue = ThreadedKernel.scheduler.newThreadQueue(true);
           joinQueue acquire's this (holder);
        }
