@@ -10,28 +10,30 @@ Forking Thread ( test thread )
 
 **IMPLEMENTATION**: 
 
-```java
-private ThreadQueue joinQueue = null; 
-  join() {
+```
+//psuedocode
 
-//disable interrupts , joined thread needs to finish without any interruptions and return immediately after finishing
-     Machine.interrupt().disable(); 
+ private ThreadQueue joinQueue = null; 
+   join() {
+
+ //disable interrupts 
+ //joined thread needs to finish without any interruptions and return immediately after finishing
+     disable interrupts; 
 
   //initialize a queue for the joined threads to execute on if it doesn’t already exist 
      if(joinQueue == null) {
           joinQueue = ThreadedKernel.scheduler.newThreadQueue(true);
-          joinQueue.acquire(this);
+          joinQueue acquire's this (holder);
        }
 
-// (caller is currently waiting for condition and make sure that this is the currentThread)  
-     if(currentThread != this && status != statusFinished) {
-          joinQueue.waitForAccess(currentThread); 
-          currentThread.sleep(); //change status to “blocked” and runnextthread
+  //caller is currently waiting for condition and make sure that this is the currentThread 
+     if currentThread is not equal to this AND status not equal to statusFinished {
+          joinQueue waitForAccess (currentThread); 
+          currentThread.sleep(); //change status to “blocked” -> run next thread
        }
-//when status is equal to statusfinished, return
-//when it is the current thread, throw exception
+  //when status is equal to statusfinished, return
+  //when it is the current thread, throw exception
 
-            //re-enable interrupts
-           Machine.interrupt().setStatus(true); 
+          re-enable interrupts 
      }
 ```
