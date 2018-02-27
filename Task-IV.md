@@ -7,7 +7,7 @@ Will test the Communicator with several speakers/listeners
 Will test Communicator with more speakers/listeners and more messages
 
 **IMPLEMENTATION:**
-
+```
  //NEW VARIABLES
  private Lock communicationLock;  
  private Condition2 currentSpeaker; 
@@ -58,3 +58,4 @@ while(messageAvailable == false) {
   //return the message
   return receivedMessage; 
 }
+```
