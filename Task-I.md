@@ -9,8 +9,8 @@ Forking Thread  ( t2 )
 Forking Thread ( test thread ) 
 
 **IMPLEMENTATION**: 
-`
 
+```java
 private ThreadQueue joinQueue = null; 
   join() {
 
@@ -34,4 +34,4 @@ private ThreadQueue joinQueue = null;
             //re-enable interrupts
            Machine.interrupt().setStatus(true); 
      }
-`
+```
