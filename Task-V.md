@@ -14,6 +14,7 @@ Search the highest priority operation on every free thread
 Our priority queue will work very simply and will only operate in that it will search through the queue for the next highest priority thread and release it
 
 **IMPLEMENTATION:**
+```
 //Psuedocode (using javascript primitives)                              |
 
 class PriorityQueue {
@@ -88,3 +89,4 @@ acquire(PriorityQueue waitQueue) {
 }
 
 }
+```
