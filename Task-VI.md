@@ -162,20 +162,19 @@ Molokai.release(); /* release this adult */
 
 
 **DESIGN QUESTIONS:** 
-7. 
+ 
 Why is it fortunate that we did not ask you to implement priority donation for
 Semaphores?
 
 **A:** 
-Priority donation for locks occurs when a certain thread (Thread A)  is waiting on another thread (Thread B)  to release their lock. However if Thread B has a lower priority than Thread A than it will not get the chance to release their lock. Therefore, Thread A can donate their priority to Thread B, in order to obtain the lock. 
-
-In terms of semaphores, we do not know which thread is currently using the semaphore. We can not tell which thread we should donate priority to. Multiple threads could be holding the semaphore and we would need to somehow determine which thread would deserve the priority donation. 
+Priority donation for locks occurs when a certain thread (Thread A)  is waiting on another thread (Thread B)  to release their lock. However if Thread B has a lower priority than Thread A than it will not get the chance to release their lock. Therefore, Thread A can donate their priority to Thread B, in order to obtain the lock. In terms of semaphores, we do not know which thread is currently using the semaphore. We can not tell which thread we should donate priority to. Multiple threads could be holding the semaphore and we would need to somehow determine which thread would deserve the priority donation. 
 
 
-8. 
+
 A student proposes to solve the boats problem by use of a counter,
 AdultsOnOahu. Since this number isn't known initially, it will be started at zero,
 and incremented by each adult thread before they do anything else. Is this
 solution likely to work? Why or why not?
 
-**A:** Can’t guarantee that all threads will do this before anything else
+**A:** 
+Can’t guarantee that all threads will do this before anything else
